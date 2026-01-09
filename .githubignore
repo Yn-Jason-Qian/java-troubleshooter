@@ -1,0 +1,39 @@
+# Skill build artifacts
+*.skill
+*.zip
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Test files
+test-*.md
+example-*.md
+
+# Node modules (if any node tools)
+node_modules/
+
+# Python cache (if any python tools)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
